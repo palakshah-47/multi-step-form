@@ -1,7 +1,7 @@
 import { useState } from 'react';
-import type { StepsProps } from '../types';
+import type { StepConfig } from '../types';
 
-export const useMultiStepForm = (steps: StepsProps[]) => {
+export const useMultiStepForm = (steps: StepConfig[]) => {
 	const [currentStepIndex, setCurrentStepIndex] = useState(0);
 
 	const next = () => {

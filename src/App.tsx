@@ -6,9 +6,9 @@ import { AddressStep } from './components/AddressStep';
 import { PersonalStep } from './components/PersonalStep';
 import { PaymentStep } from './components/PaymentStep';
 import { ReviewStep } from './components/ReviewStep';
-import type { FormData, FormStepId, StepData, StepsProps } from './types';
+import type { FormData, FormStepId, StepConfig, StepData } from './types';
 
-const STEPS: StepsProps[] = [
+const STEPS: StepConfig[] = [
 	{ id: 'personal', title: 'Personal', component: PersonalStep },
 	{ id: 'address', title: 'Address', component: AddressStep },
 	{ id: 'payment', title: 'Payment', component: PaymentStep },
